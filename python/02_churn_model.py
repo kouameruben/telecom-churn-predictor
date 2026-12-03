@@ -27,7 +27,6 @@ FEATURES = [
     "PhoneService_encoded", "PaperlessBilling_encoded",
     "InternetService_Fiber optic", "InternetService_No",
     "Contract_One year", "Contract_Two year",
-    "satisfaction_score",
 ]
 
 TARGET = "churn"
